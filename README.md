@@ -73,10 +73,6 @@ online_retail_II.xlsx
    Streamlit dashboard
 ```
 
-MinIO stands in for S3 so the whole stack runs locally at zero cost. The
-`boto3` code is identical against real AWS — only the endpoint URL changes.
-
----
 
 ## Setup
 
@@ -105,8 +101,6 @@ MinIO console at <http://localhost:9001>, MLflow at <http://localhost:5000>.
 
 ## Roadmap
 
-Build in **vertical slices**. Each phase ends with something demoable, so the
-project is never in a half-built state you can't show anyone.
 
 - [x] **Phase 0** — Docker Compose stack, schema, ingestion, ETL
 - [ ] **Phase 1** — Feature engineering + churn model + a dumb FastAPI endpoint + one Streamlit page. Ugly but end-to-end.
@@ -118,13 +112,4 @@ project is never in a half-built state you can't show anyone.
 
 ---
 
-## Notes for the write-up
 
-The things worth putting in the README of the public repo, because they are
-what separate this from a Kaggle notebook:
-
-- Why the churn label needed constructing, and what the alternatives were
-- The leakage guard, and the AUC before/after fixing it
-- Why Tweedie for CLV (zero-inflated, long right tail)
-- The 22% of rows with no `customer_id` and what was done with them
-- What "revenue at risk" means as a business number, not just a model output
