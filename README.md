@@ -13,8 +13,8 @@ online_retail_II.xlsx → MinIO (S3) → PostgreSQL → feature engineering
     → LightGBM ×2 → MLflow → scored predictions → Streamlit dashboard
 ```
 
-> **Screenshot goes here.** Add one — it is the first thing anyone looks at.
-> `![Dashboard](docs/dashboard.png)`
+
+![Dashboard](docs/dashboard.png)
 
 ---
 
